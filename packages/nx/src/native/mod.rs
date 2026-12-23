@@ -24,7 +24,6 @@ pub mod daemon;
 pub mod daemon_environment;
 #[cfg(not(target_arch = "wasm32"))]
 pub mod db;
-#[cfg(not(target_arch = "wasm32"))]
 pub mod ipc;
 #[cfg(not(target_arch = "wasm32"))]
 pub mod metrics;
